@@ -44,8 +44,8 @@ export default {
 
 ## Example Projects
 
-- [React + ESLint project](https://github.com/rstackjs/rspack-examples/tree/main/rsbuild/react-eslint)
-- [Vue 3 + ESLint project](https://github.com/rstackjs/rspack-examples/tree/main/rsbuild/vue3-eslint)
+- [React + ESLint project](https://github.com/rstackjs/rstack-examples/tree/main/rsbuild/react-eslint)
+- [Vue 3 + ESLint project](https://github.com/rstackjs/rstack-examples/tree/main/rsbuild/vue-eslint)
 
 ## Options
 
